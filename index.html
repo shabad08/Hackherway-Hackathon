@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>KisanArth — India's Agri-Economics Platform</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Noto+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--green:#2d7a4f;--green-light:#e8f5ee;--green-mid:#4caf7d;--amber:#b8630a;--text:#1a1a1a;--bg:#f7f9f5}
+html,body{height:100%;font-family:'Noto Sans',sans-serif;background:var(--bg);color:var(--text)}
+.page{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;background:linear-gradient(145deg,#e8f5ee 0%,#f7f9f5 60%,#fdf3e3 100%)}
+.logo-wrap{text-align:center;margin-bottom:48px}
+.logo{font-family:'Sora',sans-serif;font-size:36px;font-weight:700;color:var(--green);letter-spacing:-1px}
+.logo span{color:var(--amber)}
+.tagline{font-size:13px;color:#888;margin-top:6px;letter-spacing:0.3px}
+.question{font-family:'Sora',sans-serif;font-size:22px;font-weight:600;text-align:center;color:var(--text);margin-bottom:8px}
+.sub{font-size:14px;color:#666;text-align:center;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:560px;width:100%}
+@media(max-width:480px){.cards{grid-template-columns:1fr;max-width:320px}}
+.role-card{background:#fff;border:2px solid #e0e0e0;border-radius:20px;padding:32px 24px;text-align:center;cursor:pointer;transition:all 0.25s;box-shadow:0 2px 10px rgba(0,0,0,0.05);text-decoration:none;display:block;color:inherit}
+.role-card.customer:hover{border-color:var(--green);box-shadow:0 8px 30px rgba(45,122,79,0.15);transform:translateY(-3px)}
+.role-card.farmer:hover{border-color:var(--amber);box-shadow:0 8px 30px rgba(184,99,10,0.15);transform:translateY(-3px)}
+.role-icon{font-size:52px;margin-bottom:16px;display:block}
+.role-title{font-family:'Sora',sans-serif;font-size:18px;font-weight:600;margin-bottom:8px}
+.role-desc{font-size:12px;color:#888;line-height:1.6}
+.role-card.customer{border-color:rgba(45,122,79,0.3)}
+.role-card.farmer{border-color:rgba(184,99,10,0.3)}
+.cta{display:inline-block;margin-top:16px;padding:8px 20px;border-radius:20px;font-size:12px;font-weight:600;letter-spacing:0.3px}
+.cta-green{background:var(--green-light);color:var(--green)}
+.cta-amber{background:#fdf3e3;color:var(--amber)}
+.footer{margin-top:48px;font-size:11px;color:#bbb;text-align:center}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="logo-wrap">
+    <div class="logo">Kisan<span>Arth</span></div>
+    <div class="tagline">India's Agri-Economics Intelligence Platform</div>
+  </div>
+  <div class="question">Who are you?</div>
+  <div class="sub">Choose your experience to get started</div>
+  <div class="cards">
+    <a href="customer.html" class="role-card customer">
+      <span class="role-icon">🛒</span>
+      <div class="role-title">Customer</div>
+      <div class="role-desc">Browse fresh crops directly from farmers. No middlemen. Best prices.</div>
+      <div class="cta cta-green">Shop Crops →</div>
+    </a>
+    <a href="farmer.html" class="role-card farmer">
+      <span class="role-icon">🌾</span>
+      <div class="role-title">Farmer / Seller</div>
+      <div class="role-desc">Sell your produce, track prices, view orders, and calculate profits.</div>
+      <div class="cta cta-amber">Go to Dashboard →</div>
+    </a>
+  </div>
+  <div class="footer">KisanArth © 2024 · Direct farm-to-consumer platform for India</div>
+</div>
+</body>
+</html>
